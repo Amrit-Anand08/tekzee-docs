@@ -1,0 +1,8 @@
+{
+  "label": "Generators",
+  "position": 5,
+  "link": {
+    "type": "generated-index",
+    "description": "Tekzee generators — each one scaffolds a complete feature set with models, controllers, routes, services, and .env keys."
+  }
+}
